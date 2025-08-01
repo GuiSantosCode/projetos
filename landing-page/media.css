@@ -1,0 +1,52 @@
+
+@media(max-width:500px){
+
+    li{
+        margin-left: 0px;
+    }
+}
+
+
+@media(max-width: 900px){
+
+    header{
+        flex-direction: column;
+    }
+
+    main{
+        flex-direction: column;
+    }
+
+    h2{
+        font-size: 30px;
+    }
+
+    form{
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    input{
+        align-self: center;
+    }
+
+    img{
+        display: none;
+    }
+
+    ul{
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 900px) and (max-width: 1080px) {
+    
+    h1 {
+        font-size: 20px;
+    }
+    
+    h2 {
+        font-size: 30px;
+    }
+}
